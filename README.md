@@ -1,16 +1,19 @@
-## Hi there 👋
+# Revex Square LLC
 
-<!--
-**revexsquarellc/revexsquarellc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Revex Square provides medical billing and revenue cycle management services for healthcare providers across the United States.
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Healthcare technology
+- Medical billing automation
+- EHR and EMR integrations
+- Revenue cycle management
+- Healthcare data interoperability
+- Financial reporting
+- Healthcare API integration
+
+## Connect With Us
+
+- [Official Website](https://revexsquare.com/)
+- [LinkedIn](https://www.linkedin.com/company/revexsquarellc/)
+- [Twitter/X](https://x.com/revexsquarellc)
